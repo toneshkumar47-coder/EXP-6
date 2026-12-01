@@ -90,7 +90,8 @@ positive
 <img width="1033" height="722" alt="image" src="https://github.com/user-attachments/assets/c8bfc9b5-2d5e-44d3-975e-bf5243d0ced9" />
 
 negative
-<img width="1033" height="722" alt="image" src="https://github.com/user-attachments/assets/f1c1611a-df74-40d5-a339-9f09b8176729" />
+<img width="862" height="742" alt="image" src="https://github.com/user-attachments/assets/ac6fb699-81e7-4a08-8377-b69a810e80a5" />
+
 
 **Figure 4:** LVDT characteristics
 
